@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "extension-loaded",
+      "pass": true
+    },
+    {
+      "name": "production-permissions-limited-to-active-tab",
+      "pass": true
+    },
+    {
+      "name": "test-permission-limited-to-loopback",
+      "pass": true
+    },
+    {
+      "name": "browser-shortcut-registered",
+      "pass": true
+    },
+    {
+      "name": "badge-confirms-enabled",
+      "pass": true
+    },
+    {
+      "name": "page-api-overrides",
+      "pass": true
+    },
+    {
+      "name": "invalid-receiver-stays-invalid",
+      "pass": true
+    },
+    {
+      "name": "field-focus-events-preserved",
+      "pass": true
+    },
+    {
+      "name": "child-frame-not-patched",
+      "pass": true
+    },
+    {
+      "name": "latto-really-owns-compositor-focus",
+      "pass": true
+    },
+    {
+      "name": "browser-reports-focus-despite-real-handoff",
+      "pass": true
+    },
+    {
+      "name": "disable-restores-native-unfocused-state",
+      "pass": true
+    },
+    {
+      "name": "original-descriptors-restored",
+      "pass": true
+    },
+    {
+      "name": "repeat-toggle-is-idempotent",
+      "pass": true
+    },
+    {
+      "name": "other-tab-not-patched",
+      "pass": true
+    }
+  ],
+  "observations": {
+    "testOnlyPermission": "The isolated test copy grants loopback access to exercise chrome.scripting without a toolbar gesture. Production has activeTab+scripting only.",
+    "extensionId": "kdpoallcmpebfdcocblbjpmljifnnmba",
+    "permissions": {
+      "origins": [
+        "http://127.0.0.1/*"
+      ],
+      "permissions": [
+        "activeTab",
+        "scripting"
+      ]
+    },
+    "shortcuts": [
+      {
+        "description": "",
+        "name": "_execute_action",
+        "shortcut": ""
+      },
+      {
+        "description": "Toggle focus override for this page",
+        "name": "toggle-focus",
+        "shortcut": "Alt+Shift+F"
+      }
+    ],
+    "whileLattoFocused": {
+      "reported": true,
+      "native": false,
+      "hidden": false,
+      "visibility": "visible",
+      "earlyBlur": 3
+    },
+    "earlyListenerLimitation": 3
+  }
+}

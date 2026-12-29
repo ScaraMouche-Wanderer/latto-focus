@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Latto Focus",
+  "version": "1.0.0",
+  "description": "An explicit, reversible focus-report override for the current page while using Latto.",
+  "permissions": ["activeTab", "scripting"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Latto Focus", "default_popup": "popup.html"},
+  "commands": {
+    "toggle-focus": {
+      "suggested_key": {"default": "Alt+Shift+F"},
+      "description": "Toggle focus override for this page"
+    }
+  }
+}

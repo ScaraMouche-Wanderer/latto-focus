@@ -1,0 +1,25 @@
+{
+  "checksPassed": 22,
+  "productionManifestTested": true,
+  "realShortcutTested": true,
+  "observedNativeFocus": {
+    "reported": true,
+    "native": false,
+    "hidden": false,
+    "visibility": "visible",
+    "earlyBlur": 3
+  },
+  "hashes": {
+    "override.js": "ce23b726ee400af1fdbbcc99c3d2c2d89a1bd9c25921c4fca9269c12abdabeeb",
+    "background.js": "e64220768b1773412d8a0379aa6930cff814948d4d52e1dc873cd4823c2f5740",
+    "popup.html": "a3c9971cc1ebe3269b3a298b4517761f176bdbff88c62b677075bbf38d9acbac",
+    "popup.css": "d52d227df7dd10632f0e7e8940b79dea316c270d101c2bca78190a5d3438ee57",
+    "manifest.json": "38254d360f75a195cdc1561fe3dc30f47f652b75933477cbf0bb6445286a740a",
+    "popup.js": "a780ebbea17fc2b7206329cc9b36ffb136ba29c9b99703c360dc0f731c9e7b80"
+  },
+  "launcherPid": 265341,
+  "installedAt": "2026-10-28T13:33:59+0530",
+  "installedExtensionId": "dofengpbdnpopgmkojeccjhpemcbekfa",
+  "verifiedLoadedInCompanionProfile": true,
+  "disabledReasons": []
+}
